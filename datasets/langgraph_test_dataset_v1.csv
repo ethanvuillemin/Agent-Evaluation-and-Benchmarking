@@ -1,0 +1,4 @@
+question,answer,execution_time
+Qu'est-ce que LangGraph?,Echo: Qu'est-ce que LangGraph?,0.0020101070404052734
+Comment créer un agent avec LangGraph?,Echo: Comment créer un agent avec LangGraph?,0.0009891986846923828
+Quels sont les avantages de LangGraph?,Echo: Quels sont les avantages de LangGraph?,0.000993490219116211

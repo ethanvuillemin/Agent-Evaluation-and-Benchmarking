@@ -1,0 +1,21 @@
+{
+  "name": "langgraph_test_dataset_v1",
+  "source": "agent_executions",
+  "description": "Dataset de test pour agent LangGraph dumb",
+  "created_at": "2026-01-05T21:45:34.227900",
+  "shape": {
+    "rows": 3,
+    "columns": 3
+  },
+  "columns": [
+    "question",
+    "answer",
+    "execution_time"
+  ],
+  "dtypes": {
+    "question": "object",
+    "answer": "object",
+    "execution_time": "float64"
+  },
+  "file_path": "datasets\\langgraph_test_dataset_v1.csv"
+}

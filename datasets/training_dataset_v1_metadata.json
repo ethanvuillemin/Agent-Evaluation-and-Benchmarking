@@ -1,0 +1,21 @@
+{
+  "name": "training_dataset_v1",
+  "source": "manual_creation",
+  "description": "Dataset d'entra\u00eenement pour l'agent",
+  "created_at": "2026-01-05T20:50:37.747630",
+  "shape": {
+    "rows": 3,
+    "columns": 3
+  },
+  "columns": [
+    "question",
+    "answer",
+    "score"
+  ],
+  "dtypes": {
+    "question": "object",
+    "answer": "object",
+    "score": "float64"
+  },
+  "file_path": "datasets\\training_dataset_v1.csv"
+}
